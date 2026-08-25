@@ -1,0 +1,6 @@
+@ProyectoAmonicAPI_HostAddress = http://localhost:5018
+
+GET {{ProyectoAmonicAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
